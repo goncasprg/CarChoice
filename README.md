@@ -29,4 +29,4 @@ Este projeto tem como principal objetivo demonstrar as competências adquiridas 
 
 ## 📞 Contacto
 
-📧 Email: pirukacheiroso@gmail.com
+📧 Email: naotedigo69@protonmail.co
