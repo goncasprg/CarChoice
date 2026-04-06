@@ -29,4 +29,4 @@ Este projeto tem como principal objetivo demonstrar as competências adquiridas 
 
 ## 📞 Contacto
 
-📧 Email: naotedigo69@protonmail.co
+📧 Email: naotedigo69@protonmail.com
